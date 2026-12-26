@@ -1,0 +1,71 @@
+{
+  "design": "Study 4d: Horizon (H=1,2,4,8) x Curiosity (beta=0,1.5) in Matched-Difficulty Shift (Day 31), 20 fresh seeds (100..119), separated RNGs, stratified event eval",
+  "elapsed_s": 733.7,
+  "means": {
+    "H1_b0": {
+      "phaseA_ext": 2.81,
+      "recov10_ext": 4.95,
+      "phaseB_ext": 5.56,
+      "overall_cov": 0.08454,
+      "macro_state_mse": 0.04943,
+      "macro_rew_mse": 11.32229
+    },
+    "H2_b0": {
+      "phaseA_ext": 2.87333,
+      "recov10_ext": 5.085,
+      "phaseB_ext": 7.325,
+      "overall_cov": 0.09404,
+      "macro_state_mse": 0.04495,
+      "macro_rew_mse": 9.95418
+    },
+    "H4_b0": {
+      "phaseA_ext": 5.16667,
+      "recov10_ext": 4.605,
+      "phaseB_ext": 7.655,
+      "overall_cov": 0.09964,
+      "macro_state_mse": 0.04407,
+      "macro_rew_mse": 10.36795
+    },
+    "H8_b0": {
+      "phaseA_ext": 5.7,
+      "recov10_ext": 4.145,
+      "phaseB_ext": 6.535,
+      "overall_cov": 0.10378,
+      "macro_state_mse": 0.04513,
+      "macro_rew_mse": 10.64559
+    },
+    "H4_cur": {
+      "phaseA_ext": 4.05333,
+      "recov10_ext": 3.755,
+      "phaseB_ext": 7.47,
+      "overall_cov": 0.09681,
+      "macro_state_mse": 0.04282,
+      "macro_rew_mse": 9.98615
+    },
+    "H8_cur": {
+      "phaseA_ext": 5.66667,
+      "recov10_ext": 5.505,
+      "phaseB_ext": 7.2475,
+      "overall_cov": 0.10383,
+      "macro_state_mse": 0.04255,
+      "macro_rew_mse": 8.4151
+    }
+  },
+  "primary_hypotheses": {
+    "deltas": {
+      "P1_H1_vs_H8_recov10": 0.805,
+      "P2_H4cur_vs_H4b0_macro_st_mse": -0.00124,
+      "P3_H4cur_vs_H4b0_phaseB_ext": -0.185
+    },
+    "p_raw": {
+      "P1_H1_vs_H8_recov10": 0.65143,
+      "P2_H4cur_vs_H4b0_macro_st_mse": 0.59394,
+      "P3_H4cur_vs_H4b0_phaseB_ext": 0.83882
+    },
+    "p_holm": {
+      "P2_H4cur_vs_H4b0_macro_st_mse": 1.0,
+      "P1_H1_vs_H8_recov10": 1.0,
+      "P3_H4cur_vs_H4b0_phaseB_ext": 1.0
+    }
+  }
+}

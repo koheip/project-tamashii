@@ -1,0 +1,86 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{microtype}
+
+\title{\textbf{Curiosity, Replay, and Planning in Non-Stationary Worlds:\\When Better World Models Do Not Lead to Better Decisions}}
+\author{Kohei Matsunobu\\ZEN University\\\texttt{https://github.com/koheip/project-tamashii}}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Model-based reinforcement learning and artificial-life agents often assume that improving a learned world model's predictive accuracy directly improves decision-making performance. Across four staged controlled experiments (Studies 4, 4b, 4c, and 4d) in the Project TAMASHII survival environment, we systematically dissect the interactions among intrinsic curiosity, nightly sleep replay, and world-model lookahead planning (MPC). First, combining world-model prediction-error curiosity with sleep replay reduces held-out world-model MSE by 55.0\% relative to a baseline without either mechanism, yet fails to improve external return when decisions remain model-free. Second, introducing horizon-$H=4$ MPC lookahead significantly increases external return by +44.5\% ($p_{\text{holm}} = 0.04688$), but simultaneously shrinks exploration coverage ($p_{\text{holm}} = 0.00781$) and degrades held-out world-model accuracy ($p_{\text{holm}} = 0.00781$). Third, in a non-stationary world where food locations shift mid-life, adding ensemble epistemic uncertainty to MPC significantly reduces post-shift held-out state MSE by $-22.4\%$ ($p_{\text{holm}} = 0.00585$) and reward MSE by $-62.1\%$ ($p_{\text{holm}} = 0.00585$), yet the most accurate world model ($\beta = 4.0$) does not achieve the highest external return. Finally, in a 20-seed matched-difficulty shift experiment with stratified event evaluation and separated RNG streams (Study 4d), we quantify how planning horizon ($H \in \{1,2,4,8\}$) and epistemic curiosity govern post-shift adaptation. Together, our findings demonstrate that predictive accuracy, exploration coverage, and external return frequently diverge in non-stationary worlds.
+\end{abstract}
+
+\section{Introduction}
+Autonomous agents operating in open-ended or non-stationary environments must balance three coupled objectives: learning an accurate internal world model, exploring broadly enough to detect environmental shifts, and exploiting their knowledge to maximize survival reward. A common assumption in model-based reinforcement learning (MBRL) is that a lower-error world model naturally yields higher task return.
+
+In this work, we test this assumption through four staged experiments in \textbf{Project TAMASHII}, a 12$\times$12 river-divided survival environment where an agent must gather wood planks, construct bridges across a river, and harvest food while maintaining a learned neural world model. Rather than treating these experiments as a single monolithic benchmark, we present them as four progressively refined, independent controlled studies (Studies 4, 4b, 4c, and 4d), each isolating a specific mechanism and correcting confounders identified in earlier stages.
+
+\section{Related Work}
+Intrinsic motivation via forward-model prediction error has been widely studied as a driver of exploration \cite{pathak2017curiosity,burda2018exploration}. Ensemble disagreement provides a principled epistemic uncertainty bonus for model-based planning \cite{shyam2019max,sekar2020planning}. Experience replay and imagined rollouts inside learned world models (Dyna / Dreamer) enable sample-efficient consolidation \cite{sutton1991dyna,hafner2020dream}. However, the mismatch between world-model likelihood/MSE and downstream control return---the ``objective mismatch'' problem---remains a central challenge in MBRL \cite{lambert2020objective}. Our experiments provide a transparent, reproducible, low-cost empirical study of this divergence under non-stationarity.
+
+\section{Environment: Project TAMASHII}
+The TAMASHII environment is a 12$\times$12 grid divided vertically by a river at $x=6$. Wood planks appear on the west bank ($x < 6$), while food (berries, $+10$ reward) appears predominantly on the east bank ($x > 6$). Stepping onto a river tile while carrying wood builds a permanent bridge ($+5$ reward); stepping onto a river tile without wood incurs a $-1$ penalty. Each day consists of 40 steps, followed by nightly sleep consolidation where the world model is updated.
+
+\section{Experiment I (Study 4): Curiosity $\times$ Sleep Consolidation}
+\textbf{Design.} We evaluate a $2 \times 2$ factorial design (Curiosity $\in \{\text{Off}, \text{On}\}$ $\times$ Sleep Consolidation Package $\in \{\text{Off}, \text{On}\}$) across 10 seeds $\times$ 100 days using strict on-policy \texttt{Categorical} REINFORCE with valid-action masking and matched world-model gradient steps ($K=10$/day). Note that the Sleep Consolidation Package combines multi-day replay (batch 64 vs.\ 40 today-only transitions) with a 15-step imagined dream rollout from Day 5 onward.
+
+\textbf{Results.} Across Days 81--100, \texttt{C3\_Curiosity\_Sleep} achieved a 55.0\% lower mean held-out world-model MSE than \texttt{C0\_Baseline} ($0.01698$ vs.\ $0.03777$), though neither factorial main effect nor their interaction reached significance at $n=10$ after Holm correction ($p_{\text{holm}} = 0.2168$). External return showed no significant difference across conditions ($9.75$--$10.54$, $p_{\text{holm}} \ge 0.99$), indicating that a more accurate world model does not improve return when decisions remain model-free.
+
+\section{Experiment II (Study 4b): Model-Free vs.\ World-Model MPC}
+\textbf{Design.} Across 10 seeds $\times$ 60 days, we compare Model-Free REINFORCE (\texttt{M0}) against batched random-shooting World-Model MPC ($H=4$, $K=12$ rollouts, $\epsilon=0.10$, \texttt{M1}) using the learned world model.
+
+\textbf{Results.} Switching to MPC significantly increased external return by \textbf{+44.5\%} ($7.76 \to 11.22$, $p_{\text{raw}}=0.02344$, $p_{\text{holm}}=0.04688$ across 4 metrics). Crucially, however, MPC significantly narrowed exploration coverage ($13.95\% \to 10.92\%$, $p_{\text{holm}}=0.00781$) and increased held-out world-model MSE ($0.0128 \to 0.0200$, $p_{\text{holm}}=0.00781$), exposing an exploration--exploitation tradeoff in model-based planning.
+
+\section{Experiment III (Study 4c): Curiosity-Guided Ensemble MPC in a Non-Stationary World}
+\textbf{Design.} To test whether epistemic curiosity prevents exploration collapse, we train an $E=3$ ensemble world model with 12-dimensional local observations (adding 4-direction local food scent) across 10 seeds $\times$ 70 days, shifting food locations at Day 41. All four conditions (\texttt{M1\_H1}, \texttt{M2\_MPC\_H4}, \texttt{M3\_MPC\_WeakCur} $\beta=1.5$, \texttt{M4\_MPC\_MidCur} $\beta=4.0$) use identical ensemble size, replay capacity (800), update count ($K=10$), and $\epsilon=0.10$.
+
+\textbf{Results.} After Holm correction across 3 contrasts against \texttt{M2\_MPC\_H4}, epistemic curiosity significantly lowered Phase B held-out state MSE (\texttt{M3}: $-22.4\%$, $p_{\text{holm}}=0.00585$; \texttt{M4}: $-20.6\%$, $p_{\text{holm}}=0.04688$) and reward MSE (\texttt{M4}: $-62.1\%$, $p_{\text{holm}}=0.00585$). However, \texttt{M4} did not achieve the highest external return ($7.28$ vs.\ \texttt{M3} $9.51$ and \texttt{M1\_H1} $10.38$), highlighting the divergence between predictive accuracy and control return.
+
+\section{Experiment IV (Study 4d): Horizon Dependence Under Matched-Difficulty Shift}
+\label{sec:study4d}
+\textbf{Design.} In Study 4c, the Phase B shift placed two foods on the west bank (versus one in Phase A), confounding task difficulty with horizon length. Study 4d removes this confounder via a \emph{matched-difficulty shift} at Day 31 (1 west-bank food and 4 east-bank foods in both phases), evaluates 20 fresh unseen seeds (100--119) across 6 conditions (\texttt{H1\_b0}, \texttt{H2\_b0}, \texttt{H4\_b0}, \texttt{H8\_b0}, \texttt{H4\_cur}, \texttt{H8\_cur}), separates RNG streams for exploration, MPC rollouts, and replay sampling, and measures \emph{stratified event-balanced} Phase B held-out MSE (80 transitions per event class: move, river\_blocked, pickup\_wood, build\_bridge, eat\_food).
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Condition & PhA Ret & Recov10 & PhB Ret & Cov (\%) & Macro StMSE & Macro RewMSE \\
+\midrule
+\texttt{H1\_b0} & 2.81 & 4.95 & 5.56 & 8.45 & 0.0494 & 11.32 \\
+\texttt{H2\_b0} & 2.87 & 5.08 & 7.32 & 9.40 & 0.0450 & 9.95 \\
+\texttt{H4\_b0} & 5.17 & 4.61 & \textbf{7.65} & 9.96 & 0.0441 & 10.37 \\
+\texttt{H8\_b0} & \textbf{5.70} & 4.15 & 6.53 & \textbf{10.38} & 0.0451 & 10.65 \\
+\texttt{H4\_cur} & 4.05 & 3.75 & 7.47 & 9.68 & 0.0428 & 9.99 \\
+\texttt{H8\_cur} & 5.67 & \textbf{5.51} & 7.25 & \textbf{10.38} & \textbf{0.0426} & \textbf{8.42} \\
+\bottomrule
+\end{tabular}
+\caption{Study 4d (20 fresh seeds, matched-difficulty shift at Day 31, stratified event-balanced Phase B MSE).}
+\end{table}
+
+\textbf{Results.} Once west/east difficulty is matched, \texttt{H1\_b0} no longer outperforms multi-step planning in Phase B (5.56 vs.\ 7.65 for \texttt{H4\_b0}), confirming that Study 4c's \texttt{M1\_H1} advantage was driven by the west-bank food confounder. None of the three pre-registered primary contrasts reached significance after Holm correction ($P_1$ \texttt{H1} vs.\ \texttt{H8} Recov10: $+0.81$, $p_{\text{holm}}=1.0$; $P_2$ \texttt{H4\_cur} vs.\ \texttt{H4\_b0} Macro StMSE: $-0.0012$, $p_{\text{holm}}=1.0$; $P_3$ \texttt{H4\_cur} vs.\ \texttt{H4\_b0} PhB Ret: $-0.19$, $p_{\text{holm}}=1.0$). Exploratorily, \texttt{H8\_cur} achieved the highest shift recovery (5.51 vs.\ 4.15 for \texttt{H8\_b0}) and lowest stratified Macro Reward MSE (8.42 vs.\ 10.65).
+
+\section{Discussion and Limitations}
+Across four staged studies, we observe a consistent pattern: mechanisms that minimize world-model prediction error (curiosity, replay, strong epistemic bonuses) do not automatically maximize external return, and mechanisms that maximize short-term return (greedy MPC) can narrow exploration and degrade world-model coverage. Limitations include the small 12$\times$12 grid scale, random-shooting MPC (which averages over random future actions rather than optimizing full action sequences), and the need to validate these findings in continuous control and physical robotics.
+
+\section{Conclusion}
+Project TAMASHII demonstrates that in non-stationary worlds, world-model accuracy, exploration coverage, and external return are distinct axes that frequently trade off against one another. Balancing epistemic curiosity with horizon-appropriate planning is essential for resilient autonomous agents.
+
+\begin{thebibliography}{9}
+\bibitem{pathak2017curiosity} D. Pathak et al., ``Curiosity-driven Exploration by Self-supervised Prediction,'' ICML 2017.
+\bibitem{burda2018exploration} Y. Burda et al., ``Large-Scale Study of Curiosity-Driven Learning,'' ICLR 2019.
+\bibitem{shyam2019max} P. Shyam et al., ``Model-Based Active Exploration,'' ICML 2019.
+\bibitem{sekar2020planning} R. Sekar et al., ``Planning to Explore via Self-Supervised World Models,'' ICML 2020.
+\bibitem{sutton1991dyna} R. S. Sutton, ``Dyna, an Integrated Architecture for Learning, Planning, and Reacting,'' SIGART 1991.
+\bibitem{hafner2020dream} D. Hafner et al., ``Dream to Control: Learning Behaviors by Latent Imagination,'' ICLR 2020.
+\bibitem{lambert2020objective} N. Lambert et al., ``Objective Mismatch in Model-based Reinforcement Learning,'' L4DC 2020.
+\end{thebibliography}
+
+\end{document}
