@@ -12,6 +12,9 @@ An artificial-life AI agent that lives in a virtual survival world, explores via
 - **Phase 6 / Study 4b — World-Model MPC Lookahead (`study4b_wm_mpc.py`)**: 10 seeds × 60 days comparing Model-Free REINFORCE vs. `H=4` batched World-Model MPC.
   - **External Return**: `7.76 -> 11.22` (**+44.5%**, `p = 0.02344`).
   - **Exploration–Exploitation Tradeoff**: MPC significantly narrowed Exploration Coverage (`13.95% -> 10.92%`, `p = 0.00195`) and increased Held-out WM MSE (`0.0128 -> 0.0200`, `p = 0.00195`).
+- **Study 4c — Curiosity-Guided Ensemble MPC in a Non-Stationary World (`study4c_curiosity_mpc.py`)**: 10 seeds × 70 days (food shifts at Day 41), matched `E=3` ensemble, `K=10` updates/day.
+  - **Held-out State MSE (Phase B)**: `M3 (β=1.5)` reduced MSE by **−22.4%** vs. `M2 (β=0)` (**`p_holm = 0.00585`**); `M4 (β=4.0)` by **−20.6%** (**`p_holm = 0.04688`**).
+  - **Held-out Reward MSE (Phase B)**: `M4 (β=4.0)` reduced MSE by **−62.1%** vs. `M2` (**`p_holm = 0.00585`**), while `M3 (β=1.5)` achieved the best balance of External Return (`9.22` Phase A / `9.51` Phase B) and World-Model accuracy.
 - **Phase 7 — Multi-Agent TAMASHII Society (`tamashii_society.py`)**: 3 autonomous agents (`アオイ`, `ミドリ`, `アカネ`) in a shared 14×14 world with shared bridge crossing (87 times) and social episodic-memory exchange (48 times) over 5 days.
 
 ## Quick Start

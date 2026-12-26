@@ -1,0 +1,144 @@
+{
+  "design": "Study 4c: Ensemble Curiosity-MPC (E=3, H=1 vs H=4, beta=0/1.5/4.0) in Non-Stationary World (Shift at Day 41), 10 seeds x 70 days",
+  "elapsed_s": 253.7,
+  "stats": {
+    "phaseA_ext": {
+      "means": {
+        "M1_H1": 4.195,
+        "M2_MPC_H4": 8.505,
+        "M3_MPC_WeakCur": 9.22,
+        "M4_MPC_MidCur": 6.0
+      },
+      "deltas": {
+        "M2_vs_M1": 4.31,
+        "M3_vs_M2": 0.715,
+        "M4_vs_M2": -2.505
+      },
+      "p_raw": {
+        "M2_vs_M1": 0.04688,
+        "M3_vs_M2": 0.65234,
+        "M4_vs_M2": 0.21094
+      },
+      "p_holm": {
+        "M2_vs_M1": 0.14064,
+        "M4_vs_M2": 0.42188,
+        "M3_vs_M2": 0.65234
+      }
+    },
+    "phaseB_recov10_ext": {
+      "means": {
+        "M1_H1": 9.18,
+        "M2_MPC_H4": 7.79,
+        "M3_MPC_WeakCur": 7.73,
+        "M4_MPC_MidCur": 2.99
+      },
+      "deltas": {
+        "M2_vs_M1": -1.39,
+        "M3_vs_M2": -0.06,
+        "M4_vs_M2": -4.8
+      },
+      "p_raw": {
+        "M2_vs_M1": 0.42969,
+        "M3_vs_M2": 0.98047,
+        "M4_vs_M2": 0.0332
+      },
+      "p_holm": {
+        "M4_vs_M2": 0.0996,
+        "M2_vs_M1": 0.85938,
+        "M3_vs_M2": 0.98047
+      }
+    },
+    "phaseB_steady_ext": {
+      "means": {
+        "M1_H1": 10.38,
+        "M2_MPC_H4": 7.645,
+        "M3_MPC_WeakCur": 9.51,
+        "M4_MPC_MidCur": 7.28
+      },
+      "deltas": {
+        "M2_vs_M1": -2.735,
+        "M3_vs_M2": 1.865,
+        "M4_vs_M2": -0.365
+      },
+      "p_raw": {
+        "M2_vs_M1": 0.31836,
+        "M3_vs_M2": 0.38867,
+        "M4_vs_M2": 0.75391
+      },
+      "p_holm": {
+        "M2_vs_M1": 0.95508,
+        "M3_vs_M2": 0.95508,
+        "M4_vs_M2": 0.95508
+      }
+    },
+    "overall_cov": {
+      "means": {
+        "M1_H1": 0.08698,
+        "M2_MPC_H4": 0.09777,
+        "M3_MPC_WeakCur": 0.10515,
+        "M4_MPC_MidCur": 0.102
+      },
+      "deltas": {
+        "M2_vs_M1": 0.01078,
+        "M3_vs_M2": 0.00738,
+        "M4_vs_M2": 0.00424
+      },
+      "p_raw": {
+        "M2_vs_M1": 0.01367,
+        "M3_vs_M2": 0.04297,
+        "M4_vs_M2": 0.25195
+      },
+      "p_holm": {
+        "M2_vs_M1": 0.04101,
+        "M3_vs_M2": 0.08594,
+        "M4_vs_M2": 0.25195
+      }
+    },
+    "phaseB_ho_state_mse": {
+      "means": {
+        "M1_H1": 0.02563,
+        "M2_MPC_H4": 0.0228,
+        "M3_MPC_WeakCur": 0.01767,
+        "M4_MPC_MidCur": 0.01807
+      },
+      "deltas": {
+        "M2_vs_M1": -0.00284,
+        "M3_vs_M2": -0.00513,
+        "M4_vs_M2": -0.00473
+      },
+      "p_raw": {
+        "M2_vs_M1": 0.2832,
+        "M3_vs_M2": 0.00195,
+        "M4_vs_M2": 0.02344
+      },
+      "p_holm": {
+        "M3_vs_M2": 0.00585,
+        "M4_vs_M2": 0.04688,
+        "M2_vs_M1": 0.2832
+      }
+    },
+    "phaseB_ho_rew_mse": {
+      "means": {
+        "M1_H1": 3.08325,
+        "M2_MPC_H4": 2.33373,
+        "M3_MPC_WeakCur": 1.24258,
+        "M4_MPC_MidCur": 0.88528
+      },
+      "deltas": {
+        "M2_vs_M1": -0.74952,
+        "M3_vs_M2": -1.09114,
+        "M4_vs_M2": -1.44845
+      },
+      "p_raw": {
+        "M2_vs_M1": 0.65234,
+        "M3_vs_M2": 0.03125,
+        "M4_vs_M2": 0.00195
+      },
+      "p_holm": {
+        "M4_vs_M2": 0.00585,
+        "M3_vs_M2": 0.0625,
+        "M2_vs_M1": 0.65234
+      }
+    }
+  }
+}
