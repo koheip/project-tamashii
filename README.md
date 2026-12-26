@@ -16,6 +16,8 @@ An artificial-life AI agent that lives in a virtual survival world, explores via
   - **Held-out State MSE (Phase B)**: `M3 (β=1.5)` reduced MSE by **−22.4%** vs. `M2 (β=0)` (**`p_holm = 0.00585`**); `M4 (β=4.0)` by **−20.6%** (**`p_holm = 0.04688`**).
   - **Held-out Reward MSE (Phase B)**: `M4 (β=4.0)` reduced MSE by **−62.1%** vs. `M2` (**`p_holm = 0.00585`**), while `M3 (β=1.5)` achieved the best balance of External Return (`9.22` Phase A / `9.51` Phase B) and World-Model accuracy.
 - **Phase 7 — Multi-Agent TAMASHII Society (`tamashii_society.py`)**: 3 autonomous agents (`アオイ`, `ミドリ`, `アカネ`) in a shared 14×14 world with shared bridge crossing (87 times) and social episodic-memory exchange (48 times) over 5 days.
+- **Study 5 — Bidirectional Social Learning + Pure MPC (`study5_social_learning.py`)**: 10 seeds × 40 days comparing `S0_NoShare`, `S1_RandomShare`, `S2_SurpriseShare`, `S3_SuccessShare` with pure World-Model MPC (no manual `goal_bias`, matched `K=10` WM updates/day).
+  - Unbiased `S1_RandomShare` showed the strongest suggestive gains (`ExtRet 7.37 -> 8.86`, `+20.2%`; `State MSE 0.0197 -> 0.0166`, `−15.7%`, `p_holm = 0.0996`), whereas `S3_SuccessShare` inflated `Reward MSE` (`1.0932 -> 1.3002`, `+18.9%`), echoing Study 3's positive-only selection bias.
 
 ## Quick Start
 

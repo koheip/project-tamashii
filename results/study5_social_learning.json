@@ -1,0 +1,75 @@
+{
+  "design": "Study 5: Bidirectional Social Memory Sharing (S0/S1/S2/S3) with Pure World-Model MPC, 10 seeds x 40 days",
+  "elapsed_s": 151.2,
+  "stats": {
+    "final15_ext_return": {
+      "means": {
+        "S0_NoShare": 7.37,
+        "S1_RandomShare": 8.85667,
+        "S2_SurpriseShare": 7.58667,
+        "S3_SuccessShare": 7.60333
+      },
+      "deltas": {
+        "S1_RandomShare_vs_S0": 1.48667,
+        "S2_SurpriseShare_vs_S0": 0.21667,
+        "S3_SuccessShare_vs_S0": 0.23333
+      },
+      "p_raw": {
+        "S1_RandomShare_vs_S0": 0.16602,
+        "S2_SurpriseShare_vs_S0": 0.86719,
+        "S3_SuccessShare_vs_S0": 0.71484
+      },
+      "p_holm": {
+        "S1_RandomShare_vs_S0": 0.49806,
+        "S3_SuccessShare_vs_S0": 1.0,
+        "S2_SurpriseShare_vs_S0": 1.0
+      }
+    },
+    "heldout_state_mse": {
+      "means": {
+        "S0_NoShare": 0.0197,
+        "S1_RandomShare": 0.01658,
+        "S2_SurpriseShare": 0.01838,
+        "S3_SuccessShare": 0.01794
+      },
+      "deltas": {
+        "S1_RandomShare_vs_S0": -0.00311,
+        "S2_SurpriseShare_vs_S0": -0.00132,
+        "S3_SuccessShare_vs_S0": -0.00175
+      },
+      "p_raw": {
+        "S1_RandomShare_vs_S0": 0.0332,
+        "S2_SurpriseShare_vs_S0": 0.54297,
+        "S3_SuccessShare_vs_S0": 0.38086
+      },
+      "p_holm": {
+        "S1_RandomShare_vs_S0": 0.0996,
+        "S3_SuccessShare_vs_S0": 0.76172,
+        "S2_SurpriseShare_vs_S0": 0.76172
+      }
+    },
+    "heldout_rew_mse": {
+      "means": {
+        "S0_NoShare": 1.09316,
+        "S1_RandomShare": 1.1994,
+        "S2_SurpriseShare": 1.01286,
+        "S3_SuccessShare": 1.30018
+      },
+      "deltas": {
+        "S1_RandomShare_vs_S0": 0.10625,
+        "S2_SurpriseShare_vs_S0": -0.0803,
+        "S3_SuccessShare_vs_S0": 0.20702
+      },
+      "p_raw": {
+        "S1_RandomShare_vs_S0": 0.48047,
+        "S2_SurpriseShare_vs_S0": 0.62109,
+        "S3_SuccessShare_vs_S0": 0.14062
+      },
+      "p_holm": {
+        "S3_SuccessShare_vs_S0": 0.42186,
+        "S1_RandomShare_vs_S0": 0.96094,
+        "S2_SurpriseShare_vs_S0": 0.96094
+      }
+    }
+  }
+}
