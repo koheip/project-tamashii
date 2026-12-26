@@ -1,0 +1,171 @@
+{"day": 1, "step": 1, "agent": "アカネ", "tag": "pickup_wood", "jp_text": "アカネが(2,10)で木の板を拾った。"}
+{"day": 1, "step": 2, "agent": "アオイ", "tag": "pickup_wood", "jp_text": "アオイが(3,2)で木の板を拾った。"}
+{"day": 1, "step": 7, "agent": "アオイ→ミドリ", "tag": "social_share", "jp_text": "アオイがミドリに記憶を共有: 「アオイが(3,2)で木の板を拾った。」"}
+{"day": 1, "step": 10, "agent": "ミドリ", "tag": "eat_food", "jp_text": "ミドリが(1,2)で食べ物を見つけて食べた！"}
+{"day": 1, "step": 23, "agent": "ミドリ→アカネ", "tag": "social_share", "jp_text": "ミドリがアカネに記憶を共有: 「ミドリが(1,2)で食べ物を見つけて食べた！」"}
+{"day": 1, "step": 35, "agent": "アオイ", "tag": "build_bridge", "jp_text": "アオイが木の板で(7,5)に橋をかけた！"}
+{"day": 1, "step": 41, "agent": "ミドリ", "tag": "pickup_wood", "jp_text": "ミドリが(5,11)で木の板を拾った。"}
+{"day": 1, "step": 44, "agent": "ミドリ", "tag": "build_bridge", "jp_text": "ミドリが木の板で(7,10)に橋をかけた！"}
+{"day": 1, "step": 47, "agent": "アカネ", "tag": "cross_shared_bridge", "jp_text": "アカネがアオイのかけた橋(7,5)を渡った！"}
+{"day": 1, "step": 47, "agent": "アオイ→アカネ", "tag": "social_share", "jp_text": "アオイがアカネに記憶を共有: 「アオイが(3,2)で木の板を拾った。」"}
+{"day": 1, "step": 48, "agent": "アカネ", "tag": "build_bridge", "jp_text": "アカネが木の板で(7,6)に橋をかけた！"}
+{"day": 1, "step": 49, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがアカネのかけた橋(7,6)を渡った！"}
+{"day": 1, "step": 49, "agent": "アカネ", "tag": "cross_shared_bridge", "jp_text": "アカネがアオイのかけた橋(7,5)を渡った！"}
+{"day": 1, "step": 51, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがアカネのかけた橋(7,6)を渡った！"}
+{"day": 1, "step": 51, "agent": "アカネ", "tag": "cross_shared_bridge", "jp_text": "アカネがアオイのかけた橋(7,5)を渡った！"}
+{"day": 1, "step": 51, "agent": "アオイ→アカネ", "tag": "social_share", "jp_text": "アオイがアカネに記憶を共有: 「アオイが(3,2)で木の板を拾った。」"}
+{"day": 1, "step": 53, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがアカネのかけた橋(7,6)を渡った！"}
+{"day": 1, "step": 53, "agent": "アカネ", "tag": "cross_shared_bridge", "jp_text": "アカネがアオイのかけた橋(7,5)を渡った！"}
+{"day": 1, "step": 55, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがアカネのかけた橋(7,6)を渡った！"}
+{"day": 1, "step": 55, "agent": "アカネ", "tag": "cross_shared_bridge", "jp_text": "アカネがアオイのかけた橋(7,5)を渡った！"}
+{"day": 1, "step": 55, "agent": "アオイ→アカネ", "tag": "social_share", "jp_text": "アオイがアカネに記憶を共有: 「アオイが(3,2)で木の板を拾った。」"}
+{"day": 1, "step": 57, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがアカネのかけた橋(7,6)を渡った！"}
+{"day": 1, "step": 57, "agent": "アカネ", "tag": "cross_shared_bridge", "jp_text": "アカネがアオイのかけた橋(7,5)を渡った！"}
+{"day": 1, "step": 57, "agent": "アオイ→アカネ", "tag": "social_share", "jp_text": "アオイがアカネに記憶を共有: 「アオイが(3,2)で木の板を拾った。」"}
+{"day": 1, "step": 59, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがアカネのかけた橋(7,6)を渡った！"}
+{"day": 1, "step": 60, "agent": "アオイ→アカネ", "tag": "social_share", "jp_text": "アオイがアカネに記憶を共有: 「アオイが(3,2)で木の板を拾った。」"}
+{"day": 2, "step": 1, "agent": "アカネ", "tag": "pickup_wood", "jp_text": "アカネが(2,10)で木の板を拾った。"}
+{"day": 2, "step": 2, "agent": "アオイ", "tag": "eat_food", "jp_text": "アオイが(1,2)で食べ物を見つけて食べた！"}
+{"day": 2, "step": 8, "agent": "アカネ", "tag": "build_bridge", "jp_text": "アカネが木の板で(7,10)に橋をかけた！"}
+{"day": 2, "step": 10, "agent": "アオイ", "tag": "pickup_wood", "jp_text": "アオイが(3,2)で木の板を拾った。"}
+{"day": 2, "step": 12, "agent": "アオイ→ミドリ", "tag": "social_share", "jp_text": "アオイがミドリに記憶を共有: 「アオイが(3,2)で木の板を拾った。」"}
+{"day": 2, "step": 13, "agent": "アオイ→ミドリ", "tag": "social_share", "jp_text": "アオイがミドリに記憶を共有: 「アオイが(3,2)で木の板を拾った。」"}
+{"day": 2, "step": 17, "agent": "アオイ→ミドリ", "tag": "social_share", "jp_text": "アオイがミドリに記憶を共有: 「アオイが(3,2)で木の板を拾った。」"}
+{"day": 2, "step": 23, "agent": "アオイ→ミドリ", "tag": "social_share", "jp_text": "アオイがミドリに記憶を共有: 「アオイが(3,2)で木の板を拾った。」"}
+{"day": 2, "step": 27, "agent": "アオイ", "tag": "build_bridge", "jp_text": "アオイが木の板で(7,9)に橋をかけた！"}
+{"day": 2, "step": 27, "agent": "アカネ", "tag": "cross_shared_bridge", "jp_text": "アカネがアオイのかけた橋(7,9)を渡った！"}
+{"day": 2, "step": 28, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがアカネのかけた橋(7,10)を渡った！"}
+{"day": 2, "step": 29, "agent": "アカネ", "tag": "cross_shared_bridge", "jp_text": "アカネがアオイのかけた橋(7,9)を渡った！"}
+{"day": 2, "step": 29, "agent": "アオイ→アカネ", "tag": "social_share", "jp_text": "アオイがアカネに記憶を共有: 「アオイが(3,2)で木の板を拾った。」"}
+{"day": 2, "step": 30, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがアカネのかけた橋(7,10)を渡った！"}
+{"day": 2, "step": 31, "agent": "アカネ", "tag": "cross_shared_bridge", "jp_text": "アカネがアオイのかけた橋(7,9)を渡った！"}
+{"day": 2, "step": 32, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがアカネのかけた橋(7,10)を渡った！"}
+{"day": 2, "step": 33, "agent": "アカネ", "tag": "cross_shared_bridge", "jp_text": "アカネがアオイのかけた橋(7,9)を渡った！"}
+{"day": 2, "step": 33, "agent": "アオイ→アカネ", "tag": "social_share", "jp_text": "アオイがアカネに記憶を共有: 「アオイが(3,2)で木の板を拾った。」"}
+{"day": 2, "step": 34, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがアカネのかけた橋(7,10)を渡った！"}
+{"day": 2, "step": 35, "agent": "アカネ", "tag": "cross_shared_bridge", "jp_text": "アカネがアオイのかけた橋(7,9)を渡った！"}
+{"day": 2, "step": 36, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがアカネのかけた橋(7,10)を渡った！"}
+{"day": 2, "step": 37, "agent": "アカネ", "tag": "cross_shared_bridge", "jp_text": "アカネがアオイのかけた橋(7,9)を渡った！"}
+{"day": 2, "step": 38, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがアカネのかけた橋(7,10)を渡った！"}
+{"day": 2, "step": 39, "agent": "アカネ", "tag": "cross_shared_bridge", "jp_text": "アカネがアオイのかけた橋(7,9)を渡った！"}
+{"day": 2, "step": 40, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがアカネのかけた橋(7,10)を渡った！"}
+{"day": 2, "step": 41, "agent": "アカネ", "tag": "cross_shared_bridge", "jp_text": "アカネがアオイのかけた橋(7,9)を渡った！"}
+{"day": 2, "step": 43, "agent": "アカネ", "tag": "cross_shared_bridge", "jp_text": "アカネがアオイのかけた橋(7,9)を渡った！"}
+{"day": 2, "step": 44, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがアカネのかけた橋(7,10)を渡った！"}
+{"day": 2, "step": 45, "agent": "アカネ", "tag": "cross_shared_bridge", "jp_text": "アカネがアオイのかけた橋(7,9)を渡った！"}
+{"day": 2, "step": 46, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがアカネのかけた橋(7,10)を渡った！"}
+{"day": 2, "step": 46, "agent": "アオイ→アカネ", "tag": "social_share", "jp_text": "アオイがアカネに記憶を共有: 「アオイが木の板で(7,9)に橋をかけた！」"}
+{"day": 2, "step": 48, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがアカネのかけた橋(7,10)を渡った！"}
+{"day": 2, "step": 48, "agent": "アカネ", "tag": "cross_shared_bridge", "jp_text": "アカネがアオイのかけた橋(7,9)を渡った！"}
+{"day": 2, "step": 48, "agent": "アオイ→アカネ", "tag": "social_share", "jp_text": "アオイがアカネに記憶を共有: 「アオイがアカネのかけた橋(7,10)を渡った！」"}
+{"day": 2, "step": 50, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがアカネのかけた橋(7,10)を渡った！"}
+{"day": 2, "step": 50, "agent": "アカネ", "tag": "cross_shared_bridge", "jp_text": "アカネがアオイのかけた橋(7,9)を渡った！"}
+{"day": 2, "step": 51, "agent": "アオイ→アカネ", "tag": "social_share", "jp_text": "アオイがアカネに記憶を共有: 「アオイがアカネのかけた橋(7,10)を渡った！」"}
+{"day": 2, "step": 52, "agent": "アカネ", "tag": "cross_shared_bridge", "jp_text": "アカネがアオイのかけた橋(7,9)を渡った！"}
+{"day": 2, "step": 53, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがアカネのかけた橋(7,10)を渡った！"}
+{"day": 2, "step": 54, "agent": "アカネ", "tag": "cross_shared_bridge", "jp_text": "アカネがアオイのかけた橋(7,9)を渡った！"}
+{"day": 2, "step": 54, "agent": "アオイ→アカネ", "tag": "social_share", "jp_text": "アオイがアカネに記憶を共有: 「アオイがアカネのかけた橋(7,10)を渡った！」"}
+{"day": 2, "step": 56, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがアカネのかけた橋(7,10)を渡った！"}
+{"day": 2, "step": 56, "agent": "アカネ", "tag": "cross_shared_bridge", "jp_text": "アカネがアオイのかけた橋(7,9)を渡った！"}
+{"day": 2, "step": 58, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがアカネのかけた橋(7,10)を渡った！"}
+{"day": 2, "step": 58, "agent": "アカネ", "tag": "cross_shared_bridge", "jp_text": "アカネがアオイのかけた橋(7,9)を渡った！"}
+{"day": 2, "step": 59, "agent": "アオイ→アカネ", "tag": "social_share", "jp_text": "アオイがアカネに記憶を共有: 「アオイがアカネのかけた橋(7,10)を渡った！」"}
+{"day": 2, "step": 60, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがアカネのかけた橋(7,10)を渡った！"}
+{"day": 2, "step": 60, "agent": "アカネ", "tag": "cross_shared_bridge", "jp_text": "アカネがアオイのかけた橋(7,9)を渡った！"}
+{"day": 3, "step": 1, "agent": "アカネ", "tag": "pickup_wood", "jp_text": "アカネが(2,10)で木の板を拾った。"}
+{"day": 3, "step": 3, "agent": "ミドリ", "tag": "pickup_wood", "jp_text": "ミドリが(4,6)で木の板を拾った。"}
+{"day": 3, "step": 10, "agent": "アオイ", "tag": "eat_food", "jp_text": "アオイが(1,2)で食べ物を見つけて食べた！"}
+{"day": 3, "step": 18, "agent": "アオイ", "tag": "pickup_wood", "jp_text": "アオイが(3,2)で木の板を拾った。"}
+{"day": 3, "step": 22, "agent": "アオイ", "tag": "build_bridge", "jp_text": "アオイが木の板で(7,2)に橋をかけた！"}
+{"day": 3, "step": 28, "agent": "アカネ", "tag": "build_bridge", "jp_text": "アカネが木の板で(7,0)に橋をかけた！"}
+{"day": 3, "step": 32, "agent": "アオイ→アカネ", "tag": "social_share", "jp_text": "アオイがアカネに記憶を共有: 「アオイが(3,2)で木の板を拾った。」"}
+{"day": 3, "step": 33, "agent": "ミドリ", "tag": "build_bridge", "jp_text": "ミドリが木の板で(7,9)に橋をかけた！"}
+{"day": 3, "step": 37, "agent": "アオイ→アカネ", "tag": "social_share", "jp_text": "アオイがアカネに記憶を共有: 「アオイが(3,2)で木の板を拾った。」"}
+{"day": 3, "step": 38, "agent": "アオイ→アカネ", "tag": "social_share", "jp_text": "アオイがアカネに記憶を共有: 「アオイが(3,2)で木の板を拾った。」"}
+{"day": 3, "step": 40, "agent": "アオイ→アカネ", "tag": "social_share", "jp_text": "アオイがアカネに記憶を共有: 「アオイが(3,2)で木の板を拾った。」"}
+{"day": 3, "step": 46, "agent": "アオイ→アカネ", "tag": "social_share", "jp_text": "アオイがアカネに記憶を共有: 「アオイが(3,2)で木の板を拾った。」"}
+{"day": 3, "step": 47, "agent": "アオイ→アカネ", "tag": "social_share", "jp_text": "アオイがアカネに記憶を共有: 「アオイが(3,2)で木の板を拾った。」"}
+{"day": 3, "step": 52, "agent": "ミドリ", "tag": "pickup_wood", "jp_text": "ミドリが(5,11)で木の板を拾った。"}
+{"day": 3, "step": 54, "agent": "アオイ→アカネ", "tag": "social_share", "jp_text": "アオイがアカネに記憶を共有: 「アオイが(3,2)で木の板を拾った。」"}
+{"day": 3, "step": 55, "agent": "アオイ→アカネ", "tag": "social_share", "jp_text": "アオイがアカネに記憶を共有: 「アオイが(3,2)で木の板を拾った。」"}
+{"day": 3, "step": 59, "agent": "アオイ→アカネ", "tag": "social_share", "jp_text": "アオイがアカネに記憶を共有: 「アオイが(3,2)で木の板を拾った。」"}
+{"day": 4, "step": 1, "agent": "アカネ", "tag": "pickup_wood", "jp_text": "アカネが(2,10)で木の板を拾った。"}
+{"day": 4, "step": 2, "agent": "アオイ", "tag": "eat_food", "jp_text": "アオイが(1,2)で食べ物を見つけて食べた！"}
+{"day": 4, "step": 9, "agent": "ミドリ", "tag": "pickup_wood", "jp_text": "ミドリが(4,6)で木の板を拾った。"}
+{"day": 4, "step": 12, "agent": "アオイ", "tag": "pickup_wood", "jp_text": "アオイが(3,2)で木の板を拾った。"}
+{"day": 4, "step": 15, "agent": "ミドリ", "tag": "build_bridge", "jp_text": "ミドリが木の板で(7,5)に橋をかけた！"}
+{"day": 4, "step": 17, "agent": "アカネ", "tag": "build_bridge", "jp_text": "アカネが木の板で(7,9)に橋をかけた！"}
+{"day": 4, "step": 22, "agent": "アオイ", "tag": "build_bridge", "jp_text": "アオイが木の板で(7,6)に橋をかけた！"}
+{"day": 4, "step": 22, "agent": "ミドリ", "tag": "cross_shared_bridge", "jp_text": "ミドリがアオイのかけた橋(7,6)を渡った！"}
+{"day": 4, "step": 23, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがミドリのかけた橋(7,5)を渡った！"}
+{"day": 4, "step": 23, "agent": "アオイ→ミドリ", "tag": "social_share", "jp_text": "アオイがミドリに記憶を共有: 「アオイが(3,2)で木の板を拾った。」"}
+{"day": 4, "step": 24, "agent": "ミドリ", "tag": "cross_shared_bridge", "jp_text": "ミドリがアオイのかけた橋(7,6)を渡った！"}
+{"day": 4, "step": 25, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがミドリのかけた橋(7,5)を渡った！"}
+{"day": 4, "step": 25, "agent": "アオイ→ミドリ", "tag": "social_share", "jp_text": "アオイがミドリに記憶を共有: 「アオイが(3,2)で木の板を拾った。」"}
+{"day": 4, "step": 26, "agent": "ミドリ", "tag": "cross_shared_bridge", "jp_text": "ミドリがアオイのかけた橋(7,6)を渡った！"}
+{"day": 4, "step": 27, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがミドリのかけた橋(7,5)を渡った！"}
+{"day": 4, "step": 27, "agent": "アカネ", "tag": "eat_food", "jp_text": "アカネが(9,12)で食べ物を見つけて食べた！"}
+{"day": 4, "step": 28, "agent": "ミドリ", "tag": "cross_shared_bridge", "jp_text": "ミドリがアオイのかけた橋(7,6)を渡った！"}
+{"day": 4, "step": 29, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがミドリのかけた橋(7,5)を渡った！"}
+{"day": 4, "step": 30, "agent": "ミドリ", "tag": "cross_shared_bridge", "jp_text": "ミドリがアオイのかけた橋(7,6)を渡った！"}
+{"day": 4, "step": 30, "agent": "アオイ→ミドリ", "tag": "social_share", "jp_text": "アオイがミドリに記憶を共有: 「アオイが(3,2)で木の板を拾った。」"}
+{"day": 4, "step": 31, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがミドリのかけた橋(7,5)を渡った！"}
+{"day": 4, "step": 32, "agent": "ミドリ", "tag": "cross_shared_bridge", "jp_text": "ミドリがアオイのかけた橋(7,6)を渡った！"}
+{"day": 4, "step": 33, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがミドリのかけた橋(7,5)を渡った！"}
+{"day": 4, "step": 34, "agent": "ミドリ", "tag": "cross_shared_bridge", "jp_text": "ミドリがアオイのかけた橋(7,6)を渡った！"}
+{"day": 4, "step": 36, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがミドリのかけた橋(7,5)を渡った！"}
+{"day": 4, "step": 36, "agent": "ミドリ", "tag": "cross_shared_bridge", "jp_text": "ミドリがアオイのかけた橋(7,6)を渡った！"}
+{"day": 4, "step": 38, "agent": "ミドリ", "tag": "cross_shared_bridge", "jp_text": "ミドリがアオイのかけた橋(7,6)を渡った！"}
+{"day": 4, "step": 38, "agent": "アオイ→ミドリ", "tag": "social_share", "jp_text": "アオイがミドリに記憶を共有: 「アオイが(3,2)で木の板を拾った。」"}
+{"day": 4, "step": 39, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがミドリのかけた橋(7,5)を渡った！"}
+{"day": 4, "step": 39, "agent": "アオイ→ミドリ", "tag": "social_share", "jp_text": "アオイがミドリに記憶を共有: 「アオイが(3,2)で木の板を拾った。」"}
+{"day": 4, "step": 40, "agent": "ミドリ", "tag": "cross_shared_bridge", "jp_text": "ミドリがアオイのかけた橋(7,6)を渡った！"}
+{"day": 4, "step": 41, "agent": "アオイ→ミドリ", "tag": "social_share", "jp_text": "アオイがミドリに記憶を共有: 「アオイが(3,2)で木の板を拾った。」"}
+{"day": 4, "step": 47, "agent": "ミドリ", "tag": "cross_shared_bridge", "jp_text": "ミドリがアカネのかけた橋(7,9)を渡った！"}
+{"day": 4, "step": 51, "agent": "ミドリ→アカネ", "tag": "social_share", "jp_text": "ミドリがアカネに記憶を共有: 「ミドリがアカネのかけた橋(7,9)を渡った！」"}
+{"day": 4, "step": 52, "agent": "ミドリ→アカネ", "tag": "social_share", "jp_text": "ミドリがアカネに記憶を共有: 「ミドリがアカネのかけた橋(7,9)を渡った！」"}
+{"day": 4, "step": 53, "agent": "ミドリ→アカネ", "tag": "social_share", "jp_text": "ミドリがアカネに記憶を共有: 「ミドリがアカネのかけた橋(7,9)を渡った！」"}
+{"day": 4, "step": 56, "agent": "ミドリ", "tag": "eat_food", "jp_text": "ミドリが(10,9)で食べ物を見つけて食べた！"}
+{"day": 5, "step": 1, "agent": "アカネ", "tag": "pickup_wood", "jp_text": "アカネが(2,10)で木の板を拾った。"}
+{"day": 5, "step": 4, "agent": "ミドリ→アカネ", "tag": "social_share", "jp_text": "ミドリがアカネに記憶を共有: 「ミドリが(10,9)で食べ物を見つけて食べた！」"}
+{"day": 5, "step": 6, "agent": "ミドリ→アカネ", "tag": "social_share", "jp_text": "ミドリがアカネに記憶を共有: 「ミドリが(10,9)で食べ物を見つけて食べた！」"}
+{"day": 5, "step": 8, "agent": "アオイ", "tag": "eat_food", "jp_text": "アオイが(1,2)で食べ物を見つけて食べた！"}
+{"day": 5, "step": 10, "agent": "アオイ", "tag": "pickup_wood", "jp_text": "アオイが(3,2)で木の板を拾った。"}
+{"day": 5, "step": 12, "agent": "ミドリ→アカネ", "tag": "social_share", "jp_text": "ミドリがアカネに記憶を共有: 「ミドリが(10,9)で食べ物を見つけて食べた！」"}
+{"day": 5, "step": 14, "agent": "アオイ→ミドリ", "tag": "social_share", "jp_text": "アオイがミドリに記憶を共有: 「アオイが(3,2)で木の板を拾った。」"}
+{"day": 5, "step": 19, "agent": "ミドリ→アカネ", "tag": "social_share", "jp_text": "ミドリがアカネに記憶を共有: 「ミドリが(10,9)で食べ物を見つけて食べた！」"}
+{"day": 5, "step": 23, "agent": "アカネ", "tag": "build_bridge", "jp_text": "アカネが木の板で(7,1)に橋をかけた！"}
+{"day": 5, "step": 27, "agent": "ミドリ", "tag": "pickup_wood", "jp_text": "ミドリが(4,6)で木の板を拾った。"}
+{"day": 5, "step": 37, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがアカネのかけた橋(7,1)を渡った！"}
+{"day": 5, "step": 37, "agent": "ミドリ", "tag": "build_bridge", "jp_text": "ミドリが木の板で(7,9)に橋をかけた！"}
+{"day": 5, "step": 37, "agent": "アオイ→アカネ", "tag": "social_share", "jp_text": "アオイがアカネに記憶を共有: 「アオイが(3,2)で木の板を拾った。」"}
+{"day": 5, "step": 38, "agent": "アオイ", "tag": "build_bridge", "jp_text": "アオイが木の板で(7,0)に橋をかけた！"}
+{"day": 5, "step": 38, "agent": "アカネ", "tag": "cross_shared_bridge", "jp_text": "アカネがアオイのかけた橋(7,0)を渡った！"}
+{"day": 5, "step": 39, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがアカネのかけた橋(7,1)を渡った！"}
+{"day": 5, "step": 39, "agent": "アオイ→アカネ", "tag": "social_share", "jp_text": "アオイがアカネに記憶を共有: 「アオイが(3,2)で木の板を拾った。」"}
+{"day": 5, "step": 40, "agent": "アカネ", "tag": "cross_shared_bridge", "jp_text": "アカネがアオイのかけた橋(7,0)を渡った！"}
+{"day": 5, "step": 41, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがアカネのかけた橋(7,1)を渡った！"}
+{"day": 5, "step": 42, "agent": "アカネ", "tag": "cross_shared_bridge", "jp_text": "アカネがアオイのかけた橋(7,0)を渡った！"}
+{"day": 5, "step": 43, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがアカネのかけた橋(7,1)を渡った！"}
+{"day": 5, "step": 44, "agent": "アカネ", "tag": "cross_shared_bridge", "jp_text": "アカネがアオイのかけた橋(7,0)を渡った！"}
+{"day": 5, "step": 45, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがアカネのかけた橋(7,1)を渡った！"}
+{"day": 5, "step": 45, "agent": "アオイ→アカネ", "tag": "social_share", "jp_text": "アオイがアカネに記憶を共有: 「アオイが(3,2)で木の板を拾った。」"}
+{"day": 5, "step": 46, "agent": "アカネ", "tag": "cross_shared_bridge", "jp_text": "アカネがアオイのかけた橋(7,0)を渡った！"}
+{"day": 5, "step": 47, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがアカネのかけた橋(7,1)を渡った！"}
+{"day": 5, "step": 47, "agent": "アオイ→アカネ", "tag": "social_share", "jp_text": "アオイがアカネに記憶を共有: 「アオイが(3,2)で木の板を拾った。」"}
+{"day": 5, "step": 48, "agent": "アカネ", "tag": "cross_shared_bridge", "jp_text": "アカネがアオイのかけた橋(7,0)を渡った！"}
+{"day": 5, "step": 48, "agent": "アオイ→アカネ", "tag": "social_share", "jp_text": "アオイがアカネに記憶を共有: 「アオイが(3,2)で木の板を拾った。」"}
+{"day": 5, "step": 49, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがアカネのかけた橋(7,1)を渡った！"}
+{"day": 5, "step": 50, "agent": "アカネ", "tag": "cross_shared_bridge", "jp_text": "アカネがアオイのかけた橋(7,0)を渡った！"}
+{"day": 5, "step": 51, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがアカネのかけた橋(7,1)を渡った！"}
+{"day": 5, "step": 52, "agent": "アカネ", "tag": "cross_shared_bridge", "jp_text": "アカネがアオイのかけた橋(7,0)を渡った！"}
+{"day": 5, "step": 53, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがアカネのかけた橋(7,1)を渡った！"}
+{"day": 5, "step": 54, "agent": "アカネ", "tag": "cross_shared_bridge", "jp_text": "アカネがアオイのかけた橋(7,0)を渡った！"}
+{"day": 5, "step": 55, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがアカネのかけた橋(7,1)を渡った！"}
+{"day": 5, "step": 56, "agent": "アカネ", "tag": "cross_shared_bridge", "jp_text": "アカネがアオイのかけた橋(7,0)を渡った！"}
+{"day": 5, "step": 57, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがアカネのかけた橋(7,1)を渡った！"}
+{"day": 5, "step": 57, "agent": "アオイ→アカネ", "tag": "social_share", "jp_text": "アオイがアカネに記憶を共有: 「アオイがアカネのかけた橋(7,1)を渡った！」"}
+{"day": 5, "step": 58, "agent": "アカネ", "tag": "cross_shared_bridge", "jp_text": "アカネがアオイのかけた橋(7,0)を渡った！"}
+{"day": 5, "step": 58, "agent": "アオイ→アカネ", "tag": "social_share", "jp_text": "アオイがアカネに記憶を共有: 「アオイがアカネのかけた橋(7,1)を渡った！」"}
+{"day": 5, "step": 59, "agent": "アオイ", "tag": "cross_shared_bridge", "jp_text": "アオイがアカネのかけた橋(7,1)を渡った！"}
+{"day": 5, "step": 60, "agent": "アカネ", "tag": "cross_shared_bridge", "jp_text": "アカネがアオイのかけた橋(7,0)を渡った！"}

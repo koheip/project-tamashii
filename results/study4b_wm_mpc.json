@@ -1,0 +1,28 @@
+{
+  "design": "Phase 6 (Study 4b): Model-Free C3 vs World-Model MPC Lookahead (H=4, K=12), 10 seeds x 60 days",
+  "elapsed_s": 49.6,
+  "ext_return": {
+    "model_free_mean": 7.76,
+    "mpc_mean": 11.215,
+    "delta": 3.455,
+    "p_sign_flip": 0.02344
+  },
+  "food": {
+    "model_free_mean": 0.395,
+    "mpc_mean": 0.485,
+    "delta": 0.09,
+    "p_sign_flip": 0.28516
+  },
+  "coverage": {
+    "model_free_mean": 0.1395,
+    "mpc_mean": 0.1092,
+    "delta": -0.0303,
+    "p_sign_flip": 0.00195
+  },
+  "heldout_wm_mse": {
+    "model_free_mean": 0.0128,
+    "mpc_mean": 0.02,
+    "delta": 0.0072,
+    "p_sign_flip": 0.00195
+  }
+}

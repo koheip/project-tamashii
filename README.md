@@ -1,0 +1,40 @@
+# Project TAMASHII
+
+An artificial-life AI agent that lives in a virtual survival world, explores via World-Model curiosity, consolidates memories during nightly sleep, plans ahead with World-Model MPC, cooperates in a multi-agent society, and converses in Japanese using a self-pretrained `Mini-Llama3-125M` language model.
+
+## Highlights
+
+- **Virtual Survival World (`tamashii_world.py`)**: 12×12 river-divided environment with wood planks, bridges, berries, learned `CuriosityWorldModel` (MLP), Japanese episodic memory (`memory/episodic_memory.jsonl`), and nightly sleep consolidation.
+- **Memory-Grounded Japanese Dialogue (`talk_to_tamashii.py`, `train_tamashii_lora.py`)**: LoRA-adapted self-pretrained `Mini-Llama3-125M` (`tamashii_125m_v1.pt`) with day-aware retrieval and factual faithfulness guards (`test_memory_faithfulness.py`, 3/3 `pytest` passing).
+- **Live Interactive Web UI (`tamashii_app.py`)**: FastAPI + HTML5 Canvas + Auto-Play + strict on-policy `Categorical` REINFORCE + 4 real-time metrics (`Surprise`, `Held-out WM MSE`, `Exploration Coverage`, `External Return`) + live Japanese chat.
+- **Study 4 — Artificial Sleep × Curiosity (`study4_sleep_curiosity.py`)**: 2×2 controlled factorial experiment (10 seeds × 100 days, strict on-policy REINFORCE, matched WM gradient steps `K=10`, exact paired sign-flip + Holm-Bonferroni correction).
+  - Combining Curiosity + Sleep Replay (`C3`) reduced Held-out WM MSE by **55.0%** (`0.03777 -> 0.01698`, suggestive trend at `n=10`, `p_holm = 0.2168`).
+- **Phase 6 / Study 4b — World-Model MPC Lookahead (`study4b_wm_mpc.py`)**: 10 seeds × 60 days comparing Model-Free REINFORCE vs. `H=4` batched World-Model MPC.
+  - **External Return**: `7.76 -> 11.22` (**+44.5%**, `p = 0.02344`).
+  - **Exploration–Exploitation Tradeoff**: MPC significantly narrowed Exploration Coverage (`13.95% -> 10.92%`, `p = 0.00195`) and increased Held-out WM MSE (`0.0128 -> 0.0200`, `p = 0.00195`).
+- **Phase 7 — Multi-Agent TAMASHII Society (`tamashii_society.py`)**: 3 autonomous agents (`アオイ`, `ミドリ`, `アカネ`) in a shared 14×14 world with shared bridge crossing (87 times) and social episodic-memory exchange (48 times) over 5 days.
+
+## Quick Start
+
+```bash
+# 1. Run Memory Faithfulness tests
+pytest test_memory_faithfulness.py -v
+
+# 2. Run Study 4 (2x2 Curiosity x Sleep Replay, 10 seeds)
+python study4_sleep_curiosity.py
+
+# 3. Run Phase 6 / Study 4b (World-Model MPC vs Model-Free, 10 seeds)
+python study4b_wm_mpc.py
+
+# 4. Run Phase 7 (3-Agent TAMASHII Society)
+python tamashii_society.py
+
+# 5. Launch Live Interactive Web UI (http://127.0.0.1:8092)
+python tamashii_app.py
+```
+
+## Figures
+- `figures/tamashii_3day_life.png`: 3-day virtual world exploration & bridge building
+- `figures/study4_sleep_curiosity.png`: Study 4 2×2 learning curves (10-seed mean)
+- `figures/study4b_wm_mpc.png`: Phase 6 World-Model MPC vs Model-Free (10-seed mean)
+- `figures/tamashii_society.png`: Phase 7 3-agent shared world trajectories

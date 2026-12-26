@@ -1,0 +1,122 @@
+{
+  "design": "2x2 Factorial (Curiosity x SleepReplay), 10 seeds x 100 days x 40 steps, strict on-policy REINFORCE",
+  "elapsed_s": 135.3,
+  "stats": {
+    "final20_ext_return": {
+      "means": {
+        "C0_Baseline": 10.54,
+        "C1_Curiosity": 9.745,
+        "C2_SleepReplay": 10.23,
+        "C3_Curiosity_Sleep": 10.425
+      },
+      "stds": {
+        "C0_Baseline": 1.357449,
+        "C1_Curiosity": 2.023261,
+        "C2_SleepReplay": 2.392488,
+        "C3_Curiosity_Sleep": 2.328477
+      },
+      "effects": {
+        "main_curiosity": -0.3,
+        "main_sleep": 0.185,
+        "interaction": 0.99
+      },
+      "p_raw": {
+        "main_curiosity": 0.51562,
+        "main_sleep": 0.82227,
+        "interaction": 0.33008
+      },
+      "p_holm": {
+        "interaction": 0.99023,
+        "main_curiosity": 1.0,
+        "main_sleep": 1.0
+      }
+    },
+    "final20_coverage": {
+      "means": {
+        "C0_Baseline": 0.12934,
+        "C1_Curiosity": 0.139306,
+        "C2_SleepReplay": 0.130278,
+        "C3_Curiosity_Sleep": 0.136493
+      },
+      "stds": {
+        "C0_Baseline": 0.022165,
+        "C1_Curiosity": 0.011441,
+        "C2_SleepReplay": 0.017111,
+        "C3_Curiosity_Sleep": 0.021354
+      },
+      "effects": {
+        "main_curiosity": 0.00809,
+        "main_sleep": -0.000938,
+        "interaction": -0.00375
+      },
+      "p_raw": {
+        "main_curiosity": 0.17188,
+        "main_sleep": 0.89453,
+        "interaction": 0.74805
+      },
+      "p_holm": {
+        "main_curiosity": 0.51562,
+        "interaction": 1.0,
+        "main_sleep": 1.0
+      }
+    },
+    "final20_heldout_wm_mse": {
+      "means": {
+        "C0_Baseline": 0.037767,
+        "C1_Curiosity": 0.026467,
+        "C2_SleepReplay": 0.029105,
+        "C3_Curiosity_Sleep": 0.016984
+      },
+      "stds": {
+        "C0_Baseline": 0.018139,
+        "C1_Curiosity": 0.005558,
+        "C2_SleepReplay": 0.031011,
+        "C3_Curiosity_Sleep": 0.010257
+      },
+      "effects": {
+        "main_curiosity": -0.01171,
+        "main_sleep": -0.009073,
+        "interaction": -0.00082
+      },
+      "p_raw": {
+        "main_curiosity": 0.08203,
+        "main_sleep": 0.07227,
+        "interaction": 0.93164
+      },
+      "p_holm": {
+        "main_sleep": 0.2168,
+        "main_curiosity": 0.2168,
+        "interaction": 0.93164
+      }
+    },
+    "final20_food": {
+      "means": {
+        "C0_Baseline": 0.54,
+        "C1_Curiosity": 0.47,
+        "C2_SleepReplay": 0.535,
+        "C3_Curiosity_Sleep": 0.58
+      },
+      "stds": {
+        "C0_Baseline": 0.263312,
+        "C1_Curiosity": 0.207096,
+        "C2_SleepReplay": 0.344843,
+        "C3_Curiosity_Sleep": 0.223855
+      },
+      "effects": {
+        "main_curiosity": -0.0125,
+        "main_sleep": 0.0525,
+        "interaction": 0.115
+      },
+      "p_raw": {
+        "main_curiosity": 0.86328,
+        "main_sleep": 0.62891,
+        "interaction": 0.375
+      },
+      "p_holm": {
+        "interaction": 1.0,
+        "main_sleep": 1.0,
+        "main_curiosity": 1.0
+      }
+    }
+  }
+}
